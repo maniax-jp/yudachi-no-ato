@@ -8,6 +8,13 @@
     "start": "node tools/server.mjs",
     "test": "node tools/walk.mjs"
   },
-  "dependencies": { "three": "0.180.0" },
-  "devDependencies": { "playwright": "1.59.1", "jpeg-js": "0.4.4", "pngjs": "5.0.0" }
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "1.59.1",
+    "jpeg-js": "0.4.4",
+    "pngjs": "5.0.0"
+  },
+  "license": "MIT"
 }

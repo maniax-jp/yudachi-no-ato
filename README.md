@@ -75,3 +75,7 @@ HOST=0.0.0.0 npm start   # ほかの端末から開けるようにする（同�
 | `node tools/exposure.mjs` | 自動露出の時間応答の測定 |
 
 視点の書き方、基準の 15 視点、座標の決まりは `DOT.md` の 2 章にあります。
+
+## ライセンス
+
+[MIT License](LICENSE)。ただし `docs/refs/` の参考写真は対象外で、それぞれの作者とライセンス（`docs/refs/SOURCES.md`）に従います。
