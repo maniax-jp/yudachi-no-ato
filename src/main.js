@@ -96,5 +96,5 @@ async function init(){
 init().catch(error=>{
   window.failed=error.stack||String(error)
   console.error(error)
-  progress.querySelector('span').textContent=error.message||'シーンを読み込めませんでした。ページを再読み込みしてください。'
+  progress.querySelector('span').textContent=error.message||(error.type?'画像を読み込めませんでした（'+error.type+'）。':'')+'シーンを読み込めませんでした。ページを再読み込みしてください。'
 })
