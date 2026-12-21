@@ -74,7 +74,7 @@ HOST=0.0.0.0 npm start   # ほかの端末から開けるようにする（同�
 | `node tools/compare.mjs --before A --after B --out 接頭辞` | 2 組の撮影を左右に並べた比較 |
 | `node tools/exposure.mjs` | 自動露出の時間応答の測定 |
 
-`node tools/single.mjs` は、コードとテクスチャをすべて埋め込んだ単独の HTML（`dist/yudachi-no-ato.html`、約 30 MB）を作ります。サーバー無しで、ファイルを開くだけで動きます。作成済みのものは GitHub の Releases にあります。
+`node tools/single.mjs` は、コードとテクスチャをすべて埋め込んだ単独の HTML（`dist/yudachi-no-ato.html`、約 30 MB）を作ります。サーバー無しで、ファイルを開くだけで動きます。作成済みのものは GitHub の Releases にあります。`--light` を付けると、テクスチャを半分の解像度の WebP にした軽量版（約 3 MB、`ffmpeg` が必要）になります。容量に上限のある場所に置くとき用です。
 
 視点の書き方、基準の 15 視点、座標の決まりは `DOT.md` の 2 章にあります。
 

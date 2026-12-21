@@ -1,7 +1,10 @@
 // Builds one self-contained HTML file: the page, its styles, the bundled code (three.js included)
 // and every texture, so it runs by opening the file, with no server and no network.
 //
-//   node tools/single.mjs [--out dist/yudachi-no-ato.html]
+//   node tools/single.mjs [--light] [--out dist/yudachi-no-ato.html]
+//
+// --light halves every texture and stores it as WebP (needs ffmpeg): about 3 MB instead of 30,
+// for viewers with a size limit. Surfaces are a little softer close up.
 //
 // Needs esbuild (fetched by npx on first use).
 import { readFile, writeFile, mkdir, readdir, rm, cp, symlink } from 'node:fs/promises'
@@ -11,7 +14,8 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const at = process.argv.indexOf('--out')
-const out = at > 0 ? process.argv[at + 1] : root + 'dist/yudachi-no-ato.html'
+const light = process.argv.includes('--light')
+const out = at > 0 ? process.argv[at + 1] : root + `dist/yudachi-no-ato${light ? '-light' : ''}.html`
 
 // Textures are decoded from bytes embedded in the page, never requested by URL: sandboxed viewers
 // (Google Drive's HTML preview, Google Sites) block blob: and data: image requests.
@@ -56,7 +60,18 @@ const assets = {}
 for (const dir of ['public', 'public/textures']) {
   for (const name of await readdir(root + dir)) {
     if (!mime[extname(name)]) continue
-    assets[`./${dir}/${name}`] = [mime[extname(name)], (await readFile(`${root}${dir}/${name}`)).toString('base64')]
+    const file = `${root}${dir}/${name}`
+    if (light) {
+      // Colour and data maps alike: half size, WebP. Alpha (a data channel in wetness.png) stays lossless.
+      // Written to a file: through a pipe ffmpeg cannot go back to fill in the RIFF size, and browsers reject the result.
+      const temporary = `${root}dist/.texture.webp`
+      await mkdir(root + 'dist', { recursive: true })
+      const small = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-vf', 'scale=iw/2:ih/2:flags=lanczos', '-c:v', 'libwebp',
+        '-quality', name === 'scattering.png' ? '96' : '82', '-compression_level', '6', '-frames:v', '1', temporary])
+      if (small.status !== 0) { console.error(String(small.stderr)); process.exit(1) }
+      assets[`./${dir}/${name}`] = ['image/webp', (await readFile(temporary)).toString('base64')]
+      await rm(temporary)
+    } else assets[`./${dir}/${name}`] = [mime[extname(name)], (await readFile(file)).toString('base64')]
   }
 }
 

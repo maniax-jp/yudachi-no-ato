@@ -11,6 +11,11 @@ export function createGuide(walk, view, { quiet = false } = {}) {
   for (const button of document.querySelectorAll('#guide,#motion')) {
     button.addEventListener('click', e => { if (e.detail > 0) view.focus({ preventScroll: true }) })
   }
+  // Embedded viewers (Google Drive's preview, for one) refuse to capture the mouse.
+  // Dragging still works there, so only the two hints about the capture go away.
+  document.addEventListener('pointerlockerror', () => {
+    for (const hint of document.querySelectorAll('#help .lock')) hint.hidden = true
+  })
   if (quiet || !help) return   // test pages start without the guide
 
   function reveal() {
