@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T16:59:09.440Z",
+  "chrome": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "mode": "high",
+  "gpuProbe": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "loadMs": 3038,
+  "metrics": {
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "software": false,
+    "width": 1920,
+    "height": 1080,
+    "devicePixelRatio": 1,
+    "quality": "high",
+    "msaa": 0,
+    "qualityRatio": 1,
+    "frameMs": {
+      "mean": 16.67,
+      "p50": 16.7,
+      "p95": 16.8,
+      "samples": 150
+    },
+    "cpuSubmitMs": {
+      "mean": 1.22,
+      "p50": 1.2,
+      "p95": 2.1,
+      "samples": 150
+    },
+    "gpuMs": {
+      "mean": 10.18,
+      "p50": 9.4,
+      "p95": 16.43,
+      "samples": 50
+    },
+    "gpuDisjoint": false,
+    "drawCalls": {
+      "mean": 155.85,
+      "p50": 112,
+      "p95": 233,
+      "samples": 150
+    },
+    "triangles": {
+      "mean": 737371.01,
+      "p50": 648254,
+      "p95": 946998,
+      "samples": 150
+    },
+    "stats": {
+      "frame": 836,
+      "calls": 112,
+      "triangles": 569254,
+      "points": 0,
+      "lines": 0,
+      "geometries": 125,
+      "textures": 44,
+      "programs": 17
+    },
+    "frames": 150,
+    "warm": 12
+  },
+  "hooks": [
+    "frame",
+    "camera",
+    "scene",
+    "ctx",
+    "renderer",
+    "walk",
+    "quality",
+    "warmupMs",
+    "stats",
+    "pose"
+  ],
+  "errors": [],
+  "prewarmMs": 61.59999996423721,
+  "lighting": {
+    "lamps": 11,
+    "tile": 640
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "at": "2026-12-21T16:57:56.743Z",
+  "tests": {
+    "off": {
+      "metrics": {
+        "wire": {
+          "meanAbsLuma": 1.656,
+          "pctOver12": 3.232
+        },
+        "road": {
+          "meanAbsLuma": 1.788,
+          "pctOver12": 1.761
+        }
+      },
+      "errors": []
+    },
+    "on": {
+      "metrics": {
+        "wire": {
+          "meanAbsLuma": 1.345,
+          "pctOver12": 2.285
+        },
+        "road": {
+          "meanAbsLuma": 0.552,
+          "pctOver12": 0.045
+        }
+      },
+      "errors": []
+    },
+    "msaa2": {
+      "metrics": {
+        "wire": {
+          "meanAbsLuma": 1.259,
+          "pctOver12": 1.726
+        },
+        "road": {
+          "meanAbsLuma": 0.552,
+          "pctOver12": 0.047
+        }
+      },
+      "errors": []
+    }
+  },
+  "production": {
+    "normal": true,
+    "helpBefore": true,
+    "helpOpened": true,
+    "bobAfter": "false",
+    "posBefore": [
+      0.21,
+      1.55,
+      0.72
+    ],
+    "posAfter": [
+      0.12348891095978402,
+      1.55,
+      -1.6820475838984121
+    ],
+    "posAfterRun": [
+      -0.04981869854138607,
+      1.55,
+      -6.494067976798278
+    ],
+    "yawBefore": 0.036,
+    "yawAfter": -0.31400000000000006,
+    "lock": true,
+    "lockDiag": {
+      "calls": 1,
+      "error": null,
+      "focus": true,
+      "active": true
+    },
+    "escReleased": true,
+    "touchPos0": [
+      -0.05021960498291303,
+      1.55,
+      -6.505199455547684
+    ],
+    "stickShown": true,
+    "touchPos1": [
+      0.35088184512465564,
+      1.55,
+      -7.740332089807204
+    ],
+    "stickHidden": true,
+    "touchYaw0": -0.31400000000000006,
+    "touchYaw1": -0.5090000000000001,
+    "errors": []
+  }
+}

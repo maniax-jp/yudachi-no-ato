@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#101622">
+  <title>夕立のあと ｜ 路地を歩く</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="importmap">
+  {"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <main id="walk">
+    <canvas id="view" tabindex="0" aria-label="夕立のあとの路地。WASDで歩く、ドラッグで見回す、Hで操作説明"></canvas>
+    <div id="loading" role="status"><strong>夕立のあと</strong><span>路地を描いています</span></div>
+    <div id="help" hidden>
+      <div class="desktop"><span><kbd>WASD / ↑↓←→</kbd>歩く</span><span><kbd>Shift</kbd>小走り</span><span>ドラッグで見回す</span><span>クリックで視点固定</span><span><kbd>Esc</kbd>解除</span><span><kbd>H</kbd>この案内</span></div>
+      <div class="mobile">左側で歩く　右側で見回す</div>
+      <button id="motion" type="button">揺れ：オン</button>
+    </div>
+    <button id="guide" type="button" aria-label="操作案内" aria-controls="help" onclick="document.querySelector('#help').hidden=!document.querySelector('#help').hidden">?</button>
+    <div id="stick" hidden><div></div></div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

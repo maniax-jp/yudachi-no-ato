@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-21T18:33:47.991Z",
+  "loadMs": 3246,
+  "metrics": {
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "software": false,
+    "width": 1920,
+    "height": 1080,
+    "devicePixelRatio": 1,
+    "quality": "high",
+    "msaa": 0,
+    "qualityRatio": 1,
+    "frameMs": {
+      "mean": 16.67,
+      "p50": 16.7,
+      "p95": 16.7,
+      "samples": 150
+    },
+    "cpuSubmitMs": {
+      "mean": 0.96,
+      "p50": 0.9,
+      "p95": 1.4,
+      "samples": 150
+    },
+    "gpuMs": {
+      "mean": 9.21,
+      "p50": 8.95,
+      "p95": 10.93,
+      "samples": 50
+    },
+    "gpuDisjoint": false,
+    "drawCalls": {
+      "mean": 157.19,
+      "p50": 112,
+      "p95": 237,
+      "samples": 150
+    },
+    "triangles": {
+      "mean": 762699.13,
+      "p50": 648254,
+      "p95": 1020358,
+      "samples": 150
+    },
+    "stats": {
+      "frame": 836,
+      "calls": 112,
+      "triangles": 569254,
+      "points": 0,
+      "lines": 0,
+      "geometries": 127,
+      "textures": 44,
+      "programs": 18
+    },
+    "frames": 150,
+    "warm": 12
+  },
+  "prewarmMs": 69.89999997615814,
+  "errors": []
+}

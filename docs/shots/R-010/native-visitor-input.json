@@ -1,0 +1,70 @@
+{
+  "initial": {
+    "help": true,
+    "helpOpacity": "1",
+    "active": "",
+    "lock": false,
+    "test": false
+  },
+  "start": [
+    0.21,
+    1.5495447122402548,
+    0.72
+  ],
+  "early": {
+    "help": true,
+    "helpOpacity": "1",
+    "active": "",
+    "lock": false,
+    "test": false
+  },
+  "earlyPos": [
+    0.1736371183392871,
+    1.557336693152565,
+    -0.13492573840252078
+  ],
+  "afterWalk": {
+    "help": true,
+    "helpOpacity": "0.515345",
+    "active": "",
+    "lock": false,
+    "test": false
+  },
+  "latePos": [
+    0.15840980200151358,
+    1.5598815679388915,
+    -1.0075172543783713
+  ],
+  "afterGuide": {
+    "help": true,
+    "helpOpacity": "1",
+    "active": "view",
+    "lock": false,
+    "test": false
+  },
+  "beforeGuideWalk": [
+    0.14533311978576843,
+    1.5496942495162787,
+    -1.0973176356841872
+  ],
+  "afterGuideWalk": [
+    0.10053959549122415,
+    1.543836103656997,
+    -2.191974104054624
+  ],
+  "lock": {
+    "help": true,
+    "helpOpacity": "1",
+    "active": "view",
+    "lock": true,
+    "test": false
+  },
+  "afterEsc": {
+    "help": true,
+    "helpOpacity": "1",
+    "active": "view",
+    "lock": false,
+    "test": false
+  },
+  "errors": []
+}

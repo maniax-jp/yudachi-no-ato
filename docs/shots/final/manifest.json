@@ -1,0 +1,697 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "at": "2026-12-21T16:58:33.369Z",
+  "views": [
+    {
+      "filename": "start.jpg",
+      "pose": [
+        0.2,
+        1.55,
+        -0.7,
+        0.04,
+        0.08
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 298566,
+      "stats": {
+        "frame": 91,
+        "calls": 233,
+        "triangles": 946998,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "back.jpg",
+      "pose": [
+        0,
+        1.55,
+        10,
+        3.14,
+        0.03
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 296695,
+      "stats": {
+        "frame": 156,
+        "calls": 133,
+        "triangles": 664404,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "mid.jpg",
+      "pose": [
+        0,
+        1.55,
+        14,
+        -0.15,
+        0
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 282968,
+      "stats": {
+        "frame": 221,
+        "calls": 183,
+        "triangles": 807758,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "car.jpg",
+      "pose": [
+        -0.3,
+        1.45,
+        21.5,
+        -0.12,
+        -0.08
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 290867,
+      "stats": {
+        "frame": 286,
+        "calls": 177,
+        "triangles": 744530,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "carside.jpg",
+      "pose": [
+        -1.2,
+        1.4,
+        25,
+        -1.2,
+        -0.1
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 222413,
+      "stats": {
+        "frame": 351,
+        "calls": 158,
+        "triangles": 703534,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "far.jpg",
+      "pose": [
+        0,
+        1.55,
+        32,
+        0,
+        0.02
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 288028,
+      "stats": {
+        "frame": 416,
+        "calls": 160,
+        "triangles": 684170,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "end.jpg",
+      "pose": [
+        0,
+        1.55,
+        58,
+        0,
+        0.03
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 226247,
+      "stats": {
+        "frame": 481,
+        "calls": 98,
+        "triangles": 438026,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "begin.jpg",
+      "pose": [
+        0,
+        1.55,
+        -16,
+        3.14,
+        0.02
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 220936,
+      "stats": {
+        "frame": 546,
+        "calls": 105,
+        "triangles": 528280,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "sky.jpg",
+      "pose": [
+        0,
+        1.55,
+        8,
+        0.1,
+        0.75
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 241888,
+      "stats": {
+        "frame": 611,
+        "calls": 181,
+        "triangles": 909100,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "road.jpg",
+      "pose": [
+        0,
+        1.55,
+        4,
+        0,
+        -0.9
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 267470,
+      "stats": {
+        "frame": 676,
+        "calls": 155,
+        "triangles": 873454,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "tree.jpg",
+      "pose": [
+        0.5,
+        1.55,
+        2.5,
+        -0.75,
+        0.45
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 262521,
+      "stats": {
+        "frame": 741,
+        "calls": 226,
+        "triangles": 944790,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "wallL.jpg",
+      "pose": [
+        0.5,
+        1.55,
+        7,
+        1.35,
+        0.05
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 295191,
+      "stats": {
+        "frame": 806,
+        "calls": 131,
+        "triangles": 833380,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "wallR.jpg",
+      "pose": [
+        -0.5,
+        1.55,
+        12,
+        -1.4,
+        0
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 282306,
+      "stats": {
+        "frame": 871,
+        "calls": 128,
+        "triangles": 798462,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "gutter.jpg",
+      "pose": [
+        1.2,
+        0.6,
+        9,
+        -0.6,
+        -0.25
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 289306,
+      "stats": {
+        "frame": 936,
+        "calls": 216,
+        "triangles": 916364,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "pole.jpg",
+      "pose": [
+        0.6,
+        1.55,
+        4.2,
+        0.9,
+        0.6
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 268209,
+      "stats": {
+        "frame": 1001,
+        "calls": 159,
+        "triangles": 874590,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "stop.jpg",
+      "pose": [
+        -0.72,
+        1.75,
+        53.2,
+        0,
+        -0.59
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 254941,
+      "stats": {
+        "frame": 91,
+        "calls": 104,
+        "triangles": 438166,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "optics.jpg",
+      "pose": [
+        -0.15,
+        1.07,
+        22.9,
+        -0.25,
+        -0.22
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 282832,
+      "stats": {
+        "frame": 1131,
+        "calls": 176,
+        "triangles": 706442,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "collar.jpg",
+      "pose": [
+        0.82,
+        1.36,
+        1.8,
+        -0.31,
+        -0.72
+      ],
+      "variant": "final",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 267709,
+      "stats": {
+        "frame": 1196,
+        "calls": 205,
+        "triangles": 929226,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "car-gi-off.jpg",
+      "pose": [
+        -0.3,
+        1.45,
+        21.5,
+        -0.12,
+        -0.08
+      ],
+      "variant": "gi-off",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 285633,
+      "stats": {
+        "frame": 91,
+        "calls": 177,
+        "triangles": 744530,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "wallL-gi-off.jpg",
+      "pose": [
+        0.5,
+        1.55,
+        7,
+        1.35,
+        0.05
+      ],
+      "variant": "gi-off",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 290006,
+      "stats": {
+        "frame": 156,
+        "calls": 131,
+        "triangles": 833380,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    },
+    {
+      "filename": "car-shadow-off.jpg",
+      "pose": [
+        -0.3,
+        1.45,
+        21.5,
+        -0.12,
+        -0.08
+      ],
+      "variant": "shadow-off",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 295555,
+      "stats": {
+        "frame": 80,
+        "calls": 177,
+        "triangles": 744530,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 4
+    },
+    {
+      "filename": "wallL-shadow-off.jpg",
+      "pose": [
+        0.5,
+        1.55,
+        7,
+        1.35,
+        0.05
+      ],
+      "variant": "shadow-off",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 297700,
+      "stats": {
+        "frame": 145,
+        "calls": 131,
+        "triangles": 833380,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 4
+    },
+    {
+      "filename": "stop-mask.jpg",
+      "pose": [
+        -0.72,
+        1.75,
+        53.2,
+        0,
+        -0.59
+      ],
+      "variant": "stop-mask",
+      "w": 1280,
+      "h": 720,
+      "settle": "6 s + 12x1/60 s",
+      "bytes": 195720,
+      "stats": {
+        "frame": 91,
+        "calls": 104,
+        "triangles": 438166,
+        "points": 0,
+        "lines": 0,
+        "geometries": 125,
+        "textures": 44,
+        "programs": 17
+      },
+      "lamps": 11,
+      "shadowTile": 640
+    }
+  ],
+  "diagnostics": {
+    "lighting": {
+      "mode": "full",
+      "lamps": 11,
+      "shadowTile": 640,
+      "shadows": true,
+      "skyIrradiance": [
+        0.11065673828125,
+        0.100341796875,
+        0.1416015625
+      ],
+      "bakeMs": 679,
+      "setIndirect": {},
+      "setShadows": {}
+    },
+    "streetDressings": [
+      {
+        "kind": "gasMeters",
+        "side": -1,
+        "s": 10.4,
+        "offset": 2.205
+      },
+      {
+        "kind": "gasMeters",
+        "side": 1,
+        "s": 40.1,
+        "offset": 2.205
+      },
+      {
+        "kind": "collectionNet",
+        "side": 1,
+        "s": 33.512,
+        "offset": 2.185
+      },
+      {
+        "kind": "gardenHose",
+        "side": 1,
+        "s": 9.944,
+        "offset": 2.192
+      },
+      {
+        "kind": "gardenHose",
+        "side": -1,
+        "s": 36.176,
+        "offset": 2.192
+      },
+      {
+        "kind": "fireCabinet",
+        "side": 1,
+        "s": 22.7,
+        "offset": 2.269
+      },
+      {
+        "kind": "fireCabinet",
+        "side": -1,
+        "s": 54.5,
+        "offset": 2.269
+      }
+    ],
+    "carGlassProbe": "64px scene-linear HDR cube, captured once",
+    "warmupMs": 60.90000003576279
+  },
+  "stopRevision": {
+    "at": "2026-12-21T17:00:36.463Z",
+    "reason": "marking contrast in shallow water",
+    "variants": [
+      "stop.jpg",
+      "stop-mask.jpg"
+    ]
+  }
+}

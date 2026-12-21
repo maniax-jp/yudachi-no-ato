@@ -1,0 +1,53 @@
+loaded in 12.5s | mesa | ANGLE (Mesa, llvmpipe (LLVM 15.0.7 256 bits), OpenGL 4.5)
+PASS  歩行の入口 street.walk がある  —  advance, reset, state, look, setBob, cancel, limits, step
+      実描画ジオメトリの占有格子 475x2300（4 cm）: メッシュ 125（うちインスタンス 0）, 三角形 485202 中 157865 を使用, 固体セル 517812, 葉などのセル 24524
+      障害物として数えなかった描画物: 夕雲, Street · Tinted automobile glass, Street · Clear molded lamp cover
+      葉として扱った描画物（触れても失敗にしない）: Street · Garden foliage, 庭木 / 葉・松葉の枝先
+PASS  目の高さ 1.5〜1.6 m  —  1.550 m
+PASS  歩く速さ 1.3〜1.4 m/s  —  1.36 m/s
+PASS  小走り 2.5〜3 m/s  —  2.72 m/s
+PASS  斜め・横・後ろ歩きが前進より速くならない  —  斜め 1.17, 横 0.32, 後ろ 1.36 m/s
+PASS  フレームレートに依存しない（3 秒の歩行距離）  —  17 Hz 3.950, 30 Hz 3.950, 60 Hz 3.950, 144 Hz 3.950 m
+PASS  加減速が滑らか（止まるまでに少し進み、完全に止まる）  —  停止距離 0.09 m, 1.5 秒後の速さ 0.000 m/s
+PASS  ヘッドボブ：上下 0.5〜3 cm  —  ±1.4 cm, 左右 1.3 cm, 傾き 0.21°
+PASS  ヘッドボブ：歩調 1.5〜2.2 歩/秒  —  1.75 歩/秒
+PASS  立ち止まっても呼吸程度に揺れる（0.5〜8 mm）  —  4.0 mm
+PASS  揺れを切ると高さが一定  —  0.000 mm
+PASS  開始位置から車の横を抜けて奥の端まで歩ける  —  奥 s=60.5 まで 46 秒, 車の横は中心から -1.2 m の筋（余裕 0.79 m）
+PASS  振り返って手前の端まで戻れる  —  手前 s=-18.3 まで 59 秒
+PASS  往復で引っかからない（所要時間が理想の 1.2 倍以内）  —  104 秒 / 理想 102 秒
+PASS  往復中、体が物に 10 cm 以内まで近づかない  —  最小 61 cm（Street · Galvanised fittings @ s=28.1）
+      押し当て試験: 84960 点（道のり -18.6〜60.8 m を 1.3 m ごと × 3 列、開始 177 か所（物の中になる 6 か所は除外）× 8 方向 × 小走り 3 秒）
+PASS  目の高さの物に 10 cm 以内まで近づかない（ニアクリップで壁の中が見えない）  —  最小 13 cm（Street · Galvanised fittings @ 中心から 1.82 m, s=-7.1）
+FAIL  体が固い物に 10 cm 以内まで近づかない（通り抜けない）  —  最小 0 cm（Street · Galvanised fittings @ 中心から 1.90 m, s=4.5）
+      近すぎ 0 cm: Street · Weathered paint @ s=5（中心から 2.01 m, s=4.7）
+      近すぎ 0 cm: Street · Weathered paint @ s=4（中心から 1.9 m, s=4.4）
+      近すぎ 0 cm: Street · Galvanised fittings @ s=4（中心から 1.9 m, s=4.5）
+      近すぎ 0 cm: Street · Galvanised fittings @ s=28（中心から -1.89 m, s=28.3）
+      近すぎ 0 cm: Street · Weathered paint @ s=28（中心から -2 m, s=28.1）
+      近すぎ 2 cm: Street · Weathered paint @ s=29（中心から -1.87 m, s=28.5）
+      近すぎ 2 cm: Street · Galvanised fittings @ s=5（中心から 1.9 m, s=4.5）
+      近すぎ 5 cm: Street · Galvanised fittings @ s=29（中心から -1.86 m, s=28.8）
+      近すぎ 8 cm: Street · Weathered paint @ s=-6（中心から -2.02 m, s=-6）
+      近すぎ 8 cm: Street · Weathered paint @ s=8（中心から -2.03 m, s=8.1）
+      近すぎ 8 cm: Street · Weathered paint @ s=30（中心から 2.03 m, s=29.8）
+      近すぎ 8 cm: Street · Weathered paint @ s=18（中心から 2.02 m, s=18.1）
+      近すぎ 9 cm: 街並み / metal @ s=58（中心から -2.19 m, s=58.4）
+      近すぎ 9 cm: Street · Galvanised fittings @ s=27（中心から -2.14 m, s=27.1）
+      葉・植え込みへの最小距離 0 cm（Street · Garden foliage @ s=-2.0）※葉は通り抜けても失敗にしない
+PASS  歩ける範囲の外へ出ない  —  中心線から最大 2.19 m（塀の面は 2.46 m）, 範囲外 0 点
+PASS  壁に斜めに当たっても沿って滑る（止まり込みが 12% 未満）  —  3 / 708 回で 0.9 m 未満しか進めず
+      止まり込みの例 [s, 列, 向き°, 進んだ m]: [[2.6,1.2,315,0.89],[14.3,-1.2,45,0.58],[22.1,1.2,225,0.81]]
+PASS  W キーで前へ歩く  —  2 秒で 2.59 m
+PASS  ↓ キーで後ろへ下がる  —  1 秒で 1.14 m
+PASS  D キーで右へ動く  —  1 秒で x 1.32 m
+PASS  Shift で小走りになる  —  2 秒で 5.18 m
+PASS  5 秒止まったフレームのあとに位置が飛ばない  —  0.05 m
+PASS  フォーカスを失うと歩きが止まる  —  0.00 m
+PASS  H キーで操作案内が出る  —  hidden: true → false
+PASS  ドラッグで見回せる（右へ引くと右を向き、上へ引くと上を向く）  —  yaw 0.04 → -0.26, pitch 0.08 → 0.18
+PASS  タッチ：左側のスティックで歩く  —  スティック表示 true, 2 秒で 2.59 m
+PASS  タッチ：右側で見回す（右へ引くと右を向く）  —  yaw 0.04 → -0.22
+PASS  タッチ：指を離すと止まる  —  0.000 m
+
+29 / 30 項目が合格

@@ -1,0 +1,22 @@
+:root { color-scheme:dark; font-family:"Hiragino Sans","Yu Gothic",sans-serif; background:#101622; color:#fffaf0 }
+* { box-sizing:border-box }
+body { margin:0; overscroll-behavior:none; user-select:none }
+#walk,#view,#loading { position:absolute; inset:0; width:100%; height:100%; overflow:hidden }
+#view { display:block; outline:none; touch-action:none; cursor:grab }
+#view:active { cursor:grabbing }
+#loading { display:flex; align-items:center; justify-content:center; flex-direction:column; gap:1.4rem; background:radial-gradient(ellipse at 50% 150%,#95564b,#383447 46%,#101622 79%); transition:opacity .45s; pointer-events:none }
+#loading strong { font-family:"Yu Mincho","Hiragino Mincho ProN",serif; font-weight:400; font-size:27px; letter-spacing:.42em; text-indent:.42em }
+#loading span { font-size:11px; color:#e8dcce; letter-spacing:.18em; max-width:80vw; text-align:center; line-height:1.9 }
+#help { position:absolute; bottom:max(22px,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); background:#0a0d15a1; color:#fffafa; text-shadow:0 1px 4px #000; border:1px solid #fff2; border-radius:26px; padding:10px 19px; font-size:12px; letter-spacing:.07em; white-space:nowrap; pointer-events:none; transition:opacity .35s }
+#help .desktop { display:flex; flex-wrap:wrap; justify-content:center; gap:7px 20px }
+#help .desktop span { white-space:nowrap }
+kbd { font:500 11px system-ui; letter-spacing:1px; padding:2px 5px; margin-right:4px; border:1px solid #fff5; border-radius:4px }
+.mobile { display:none }
+#guide,#motion { color:#fff;background:#17202eb5;border:1px solid #fff5;border-radius:1rem;pointer-events:auto;cursor:pointer;font:inherit }
+#guide {position:absolute;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));width:30px;height:30px;opacity:.55}
+#motion {margin:.3em .7em;padding:.2em .6em}
+#help {max-width:calc(100% - 80px);white-space:normal;text-align:center}
+#stick[hidden],#help[hidden]{display:none}
+#stick { position:absolute; pointer-events:none; width:92px; height:92px; margin:-46px; border-radius:50%; border:1px solid #fff6; background:#0002 }
+#stick>div { width:34px; height:34px; margin:28px; border-radius:50%; background:#fff8 }
+@media (pointer:coarse),(max-width:480px) { #help .desktop {display:none} .mobile {display:block} }
